@@ -1,0 +1,104 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "模块描述"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "鸿蒙外卖"
+    },
+    {
+      "name": "restaurant_name",
+      "value": "美坛外卖遥遥领先"
+    },
+    {
+      "name": "login",
+      "value": "登录/注册>"
+    },
+    {
+      "name": "personalInfo",
+      "value": "个人信息"
+    },
+    {
+      "name": "avatar",
+      "value": "头像"
+    },
+    {
+      "name": "nickname",
+      "value": "昵称"
+    },
+    {
+      "name": "inputNickname",
+      "value": "请输入昵称"
+    },
+    {
+      "name": "inputPhone",
+      "value": "授权手机号"
+    },
+    {
+      "name": "phone",
+      "value": "手机号"
+    },
+    {
+      "name": "dearUser",
+      "value": "亲爱的用户>"
+    },
+    {
+      "name": "hwid_no_internet_connect",
+      "value": "网络未连接，请检查网络设置。"
+    },
+    {
+      "name": "hwid_text_button_known",
+      "value": "知道了"
+    },
+    {
+      "name": "agree",
+      "value": "已阅读并同意"
+    },
+    {
+      "name": "and",
+      "value": "和"
+    },
+    {
+      "name": "privacy",
+      "value": "隐私政策"
+    },
+    {
+      "name": "protocols",
+      "value": "用户服务协议"
+    },
+    {
+      "name": "others",
+      "value": "其他方式登录"
+    },
+    {
+      "name": "end",
+      "value": "。"
+    },
+    {
+      "name": "appName",
+      "value": "应用名称"
+    },
+    {
+      "name": "appDesc",
+      "value": "应用描述"
+    },
+    {
+      "name": "privacy_content",
+      "value": "1.本《隐私政策》适用于全民投票的全部产品和服务，包括H5网站、iOS端应用程序、安卓端应用程序等全部终端客户端。\n\n2.请您在使用各项产品和或服务前，仔细阅读并充分理解本隐私政策的全部内容。一旦您使用或继续使用我们的产品/服务，即表示您同意我们按照本隐私政策使用和处理您的相关信息。\n\n3.我们可能会不时依据法律法规或业务调整对本隐私政策进行修订。当本隐私政策发生变更后，我们会在此协议提示更新时间并向您展示变更后的内容。\n\n4.您需理解，只有在您确认并同意变更后的《隐私政策》，我们才会依据变更后的隐私政策收集、使用、处理和存储您的个人信息；您有权拒绝同意变更后的隐私政策，但请您知悉，一旦您拒绝同意变更后的隐私政策，可能导致您不能或不能继续完整使用全民投票的相关服务和功能，或者无法达到我们拟达到的服务效果。"
+    },
+    {
+      "name": "about_content",
+      "value": "无"
+    },
+    {
+      "name": "huiyuan_date",
+      "value": "尊敬的用户，您的会员还有99天到期，请联系我们进行会员续费处理"
+    }
+  ]
+}
